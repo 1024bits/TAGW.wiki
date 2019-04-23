@@ -1,6 +1,8 @@
 # Introduction
 
 copy from https://github.com/baoyingwang/LibrariesEvaluation/wiki/Vertx-Thread-Model---%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B 
+
+
 Vertx线程模型在官方文档，以及多个blog中都有总结, 如
 * http://colobu.com/2016/03/31/vertx-thread-model/ Vert.x 线程模型揭秘 bt 鸟窝 2016年03月31日
 * https://teivah.io/blog/vertx-understanding-core-concepts/
